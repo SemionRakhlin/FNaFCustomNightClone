@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="fnaf/fnaf.vcxproj" Id="d5fb5035-cf3d-49d7-86f8-945bcf796491" />
+</Solution>
