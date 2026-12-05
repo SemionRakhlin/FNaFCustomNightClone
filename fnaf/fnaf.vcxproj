@@ -140,11 +140,31 @@
     <ClCompile Include="Button.cpp" />
     <ClCompile Include="Door.cpp" />
     <ClCompile Include="fnaf.cpp" />
+    <ClCompile Include="sqlite3.c" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Animatronic.h" />
+    <ClInclude Include="brain.h" />
     <ClInclude Include="Button.h" />
+    <ClInclude Include="CameraButton.h" />
+    <ClInclude Include="Cameras.h" />
+    <ClInclude Include="Clock.h" />
+    <ClInclude Include="custom_night.h" />
+    <ClInclude Include="Database.h" />
     <ClInclude Include="Door.h" />
+    <ClInclude Include="GameState.h" />
+    <ClInclude Include="Jumpscare.h" />
+    <ClInclude Include="Menu.h" />
     <ClInclude Include="office.h" />
+    <ClInclude Include="PlayerAction.h" />
+    <ClInclude Include="Power.h" />
+    <ClInclude Include="Register.h" />
+    <ClInclude Include="sqlite3.h" />
+    <ClInclude Include="Tablet.h" />
+    <ClInclude Include="toggle.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="save_data.txt" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

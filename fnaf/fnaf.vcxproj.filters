@@ -24,6 +24,9 @@
     <ClCompile Include="Door.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="sqlite3.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="office.h">
@@ -35,5 +38,56 @@
     <ClInclude Include="Door.h">
       <Filter>Source Files</Filter>
     </ClInclude>
+    <ClInclude Include="GameState.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Menu.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="PlayerAction.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="toggle.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Cameras.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CameraButton.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Tablet.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Animatronic.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="brain.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="custom_night.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Power.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Clock.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Database.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Register.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="sqlite3.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Jumpscare.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="save_data.txt" />
   </ItemGroup>
 </Project>
